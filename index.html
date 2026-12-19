@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alejo | Desarrollador Web</title>
+  <meta name="description" content="Portafolio y perfil de Alejo: desarrollo web con Laravel, Python, Linux y Docker." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            void: '#040406',
+            surface: '#0a090e',
+            line: '#1a1625',
+            accent: {
+              DEFAULT: '#8b5cf6',
+              soft: '#c4b5fd',
+              deep: '#5b21b6'
+            },
+            touch: {
+              DEFAULT: '#22d3ee',
+              dim: '#083344'
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-void text-zinc-300 antialiased selection:bg-accent/35 selection:text-purple-100">
+  <!-- Ambiente muy oscuro con morado dominante y un toque cyan -->
+  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+    <div class="absolute -top-48 left-1/2 -translate-x-1/2 h-[30rem] w-[44rem] rounded-full bg-purple-950/35 blur-[130px]"></div>
+    <div class="absolute bottom-0 right-0 h-[18rem] w-[22rem] rounded-full bg-cyan-950/20 blur-[120px]"></div>
+  </div>
+
+  <!-- Navegación -->
+  <header class="sticky top-0 z-20 border-b border-line bg-void/90 backdrop-blur-md">
+    <div class="mx-auto flex max-w-4xl items-center justify-between px-6 py-4">
+      <a href="#inicio" class="font-mono text-sm font-semibold tracking-wide text-accent-soft hover:text-touch transition">
+        @ialejodev
+      </a>
+      <nav class="flex items-center gap-6 text-sm text-zinc-400">
+        <a href="#stack" class="hover:text-accent-soft transition">Stack</a>
+        <a href="#proyectos" class="hover:text-accent-soft transition">En qué trabajo</a>
+        <a href="#contacto" class="hover:text-accent-soft transition">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio" class="mx-auto max-w-4xl px-6">
+    <!-- Hero -->
+    <section class="py-20 md:py-28">
+      <div class="inline-flex items-center gap-2 rounded-full border border-purple-900/50 bg-purple-950/25 px-3 py-1 text-xs font-medium text-accent-soft mb-6">
+        <span class="h-1.5 w-1.5 rounded-full bg-touch animate-pulse"></span>
+        Aprendiendo y construyendo
+      </div>
+
+      <h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl">
+        Hola, soy <span class="bg-gradient-to-r from-purple-400 via-violet-500 to-cyan-400 bg-clip-text text-transparent">Alejo</span>.
+      </h1>
+
+      <p class="mt-5 max-w-2xl text-base leading-relaxed text-zinc-400 sm:text-lg">
+        Desarrollador en etapa inicial enfocado en <strong class="text-zinc-200 font-medium">desarrollo web</strong>,
+        con experiencia práctica en <strong class="text-zinc-200 font-medium">Laravel</strong> y
+        <strong class="text-zinc-200 font-medium">Python</strong>, trabajando en
+        <strong class="text-zinc-200 font-medium">Linux + Docker</strong>.
+      </p>
+
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a
+          href="https://github.com/ialejodev"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 rounded-lg bg-accent-deep border border-purple-500/40 px-5 py-2.5 text-sm font-medium text-white shadow-lg shadow-purple-950/50 hover:bg-accent hover:text-void transition"
+        >
+          Ver GitHub
+        </a>
+        <a
+          href="mailto:ialejodev@proton.me"
+          class="inline-flex items-center gap-2 rounded-lg border border-line bg-surface px-5 py-2.5 text-sm font-medium text-zinc-200 hover:border-touch/50 hover:text-touch transition"
+        >
+          Contactar
+        </a>
+      </div>
+    </section>
+
+    <!-- Stack y herramientas -->
+    <section id="stack" class="py-12 border-t border-line">
+      <h2 class="text-xl font-semibold text-white mb-6">Stack y herramientas</h2>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl border border-line bg-surface p-5">
+          <h3 class="text-sm font-medium text-accent-soft mb-3">Backend &amp; Frameworks</h3>
+          <div class="flex flex-wrap gap-2 text-xs text-zinc-300">
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">PHP</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">Laravel</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">Python</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-line bg-surface p-5">
+          <h3 class="text-sm font-medium text-accent-soft mb-3">Frontend &amp; Bases de datos</h3>
+          <div class="flex flex-wrap gap-2 text-xs text-zinc-300">
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">HTML / CSS</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">Tailwind</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">Bootstrap</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">MySQL / SQLite</span>
+          </div>
+        </div>
+
+        <div class="rounded-xl border border-line bg-surface p-5 sm:col-span-2 lg:col-span-1">
+          <h3 class="text-sm font-medium text-accent-soft mb-3">Entorno &amp; QA</h3>
+          <div class="flex flex-wrap gap-2 text-xs text-zinc-300">
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">Linux</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">Docker</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">Git</span>
+            <span class="rounded-md border border-purple-900/50 bg-void px-2.5 py-1">QA / Trello</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- En qué estoy trabajando -->
+    <section id="proyectos" class="py-12 border-t border-line">
+      <h2 class="text-xl font-semibold text-white mb-6">En qué estoy trabajando</h2>
+      <div class="grid gap-4 md:grid-cols-3">
+        <article class="rounded-xl border border-line bg-surface p-5 hover:border-purple-700/70 transition">
+          <h3 class="font-medium text-white">Apps con Laravel + Docker</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+            Módulos CRUD, catálogos y sistemas de mantenimiento de equipos con entornos reproducibles.
+          </p>
+        </article>
+
+        <article class="rounded-xl border border-line bg-surface p-5 hover:border-purple-700/70 transition">
+          <h3 class="font-medium text-white">Scripts en Python</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+            Lógica de programación y pequeñas automatizaciones para apoyar tareas del día a día.
+          </p>
+        </article>
+
+        <article class="rounded-xl border border-line bg-surface p-5 hover:border-purple-700/70 transition">
+          <h3 class="font-medium text-white">QA y documentación</h3>
+          <p class="mt-2 text-sm leading-relaxed text-zinc-400">
+            Pruebas funcionales, reporte claro de errores y organización de documentación técnica.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-12 border-t border-line">
+      <div class="rounded-2xl border border-purple-900/40 bg-gradient-to-br from-surface to-purple-950/15 p-8 text-center">
+        <h2 class="text-xl font-semibold text-white">Contacto</h2>
+        <p class="mt-2 text-sm text-zinc-400">
+          ¿Quieres ver mis repositorios o escribirme por algún proyecto?
+        </p>
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-4 text-sm">
+          <a
+            href="https://github.com/ialejodev"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-accent-soft hover:text-touch underline underline-offset-4 transition"
+          >
+            github.com/ialejodev
+          </a>
+          <span class="text-zinc-700">•</span>
+          <a
+            href="mailto:ialejodev@proton.me"
+            class="text-touch/90 hover:text-accent-soft underline underline-offset-4 transition"
+          >
+            ialejodev@proton.me
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-line py-8 text-center text-xs text-zinc-500">
+    Hecho por <span class="text-zinc-400">ialejodev</span>
+  </footer>
+</body>
+</html>
